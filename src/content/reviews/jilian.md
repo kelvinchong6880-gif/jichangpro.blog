@@ -87,7 +87,7 @@ testNote: "本文价格与线路信息整理自官网公开资料；文中“第
 
 ## 极连云注册与优惠码
 
-**官网注册（含推广参数）：** <a href="https://reuire23oure.jilianat.homes/#/?code=N0n7rZyp" target="_blank" rel="sponsored noopener noreferrer" class="btn btn-primary">前往极连云官网</a>
+**官网注册（含推广参数）：** <a href="https://kdjhao.jlyvipaff.com/#/?code=XCwUhWJy" target="_blank" rel="sponsored noopener noreferrer" class="btn btn-primary">前往极连云官网</a>
 
 **优惠码：** <code class="promo-code copy-code" data-code="ji8888" title="点击复制">ji8888 <span class="copy-icon">📋</span></code>（点击复制）（优惠幅度及适用套餐以结算页为准）
 

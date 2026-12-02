@@ -129,7 +129,7 @@ https://jichangpro.blog/tutorials/iplc-iepl-difference/
 
 每月核对一次官网价格，价格变动、新评测和教程会第一时间发在这里。
 部分链接含推广参数，详见 https://jichangpro.blog/disclosure/
-联系：kelvinchong6880@gmail.com
+联系：jichangpro@qq.com
 ```
 
 ### 文案 D｜友链 / 投稿邮件
@@ -145,7 +145,7 @@ https://jichangpro.blog/tutorials/iplc-iepl-difference/
 想问问是否方便交换友情链接？我们可以把你的网站放在页脚友链中。也欢迎在你的文章中引用我们的对比数据，我们会注明来源并回链。
 
 谢谢！
-机场 Pro｜kelvinchong6880@gmail.com
+机场 Pro｜jichangpro@qq.com
 ```
 
 ## 四、每月复盘

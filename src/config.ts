@@ -6,7 +6,7 @@ export const siteConfig = {
   // 全站“最后更新”日期：每次核对价格/更新榜单后修改这里（格式 YYYY-MM-DD）
   lastUpdated: '2026-10-23',
   // 联系方式（显示在关于页、页脚，并写入结构化数据）
-  email: 'kelvinchong6880@gmail.com',
+  email: 'jichangpro@qq.com',
   // Sogo 云 Telegram 频道（本站主推品牌的频道，不是本站自己的频道）
   telegramChannel: 'https://t.me/sogocloudzxjc',
   // 演示模式控制开关

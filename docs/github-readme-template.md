@@ -38,7 +38,7 @@
 
 ## 联系
 
-Sogo 云 Telegram 频道（本站主推品牌）：https://t.me/sogocloudzxjc · 邮箱：kelvinchong6880@gmail.com
+Sogo 云 Telegram 频道（本站主推品牌）：https://t.me/sogocloudzxjc · 邮箱：jichangpro@qq.com
 
 ---
 本仓库仅供技术交流与消费参考，不提供任何网络代理服务，请遵守所在地区法律法规。

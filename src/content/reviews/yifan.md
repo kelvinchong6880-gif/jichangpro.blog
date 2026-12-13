@@ -3,7 +3,7 @@ title: "一翻云评测2026：套餐价格、线路与优缺点分析"
 description: "一翻云怎么样？本文整理一翻云全部套餐价格（月付 ¥20 起，150GB/月）、年付小包与不限时流量包，按用量给出选购建议，并与同价位机场对比，附优惠码 1FLYYUN。"
 serviceId: "yifan"
 publishedAt: 2026-10-02
-updatedAt: 2026-10-23
+updatedAt: 2026-12-13
 draft: false
 author: "机场 Pro 编辑部"
 thirdParty:
@@ -29,8 +29,8 @@ testNote: "本文价格与线路信息整理自官网公开资料；文中“第
 | 不限时流量包 | 3 档，¥100 起（100GB） |
 | 支持客户端 | Clash、Shadowrocket、v2rayN |
 | 设备数限制 | 官网未明确标注 |
-| 优惠码 | `1FLYYUN`（优惠幅度及适用套餐以结算页为准） |
-| 价格核验 | 2026-10-02 |
+| 优惠码 | `1FLYYUN`（新用户 9 折，适用套餐以结算页为准） |
+| 价格核验 | 2026-12-13 |
 
 ## 套餐价格明细
 
@@ -69,7 +69,7 @@ testNote: "本文价格与线路信息整理自官网公开资料；文中“第
 | **一翻云** | ¥20 | 150GB | ¥0.133 |
 | [二猫云](/reviews/ermao/) | ¥20 | 130GB | ¥0.154 |
 | [全球云](/reviews/quanqiu/) | ¥20 | 120GB | ¥0.167 |
-| [光速云](/reviews/guangsu/) | ¥23 | 138GB | ¥0.167 |
+| [光速云](/reviews/guangsu/) | ¥25 | 168GB | ¥0.149 |
 | [宇宙云](/reviews/yuzhou/) | ¥25 | 160GB | ¥0.156 |
 | [Sogo 云](/reviews/sogo/) | ¥25 | 150GB | ¥0.167 |
 | [飞猫云](/reviews/feimao/) | ¥25 | 150GB | ¥0.167 |
@@ -85,6 +85,7 @@ testNote: "本文价格与线路信息整理自官网公开资料；文中“第
 
 ## 需要注意
 
+- 轻享版另有限时季付特惠 ¥48/季（平常季付 ¥55），以官网实际显示为准。
 - 自研客户端的功能与兼容性尚未经本站测试，也可使用 Clash 等通用客户端。
 - 线路与解锁能力均为官网宣称，本站尚未完成独立实测，建议先购买月付验证晚高峰表现。
 
@@ -96,6 +97,6 @@ testNote: "本文价格与线路信息整理自官网公开资料；文中“第
 
 **官网注册（含推广参数）：** <a href="https://wzjc.1flyunaff.cc/#/?code=0tH3Mmch" target="_blank" rel="sponsored noopener noreferrer" class="btn btn-primary">前往一翻云官网</a>
 
-**优惠码：** <code class="promo-code copy-code" data-code="1FLYYUN" title="点击复制">1FLYYUN <span class="copy-icon">📋</span></code>（点击复制）（优惠幅度及适用套餐以结算页为准）
+**优惠码：** <code class="promo-code copy-code" data-code="1FLYYUN" title="点击复制">1FLYYUN <span class="copy-icon">📋</span></code>（点击复制）（新用户 9 折，适用套餐以结算页为准）
 
 新手使用流程：注册 → 购买套餐 → 复制订阅链接 → 导入客户端。不熟悉的话可以先看 [机场是什么](/tutorials/what-is-jichang/) 和 [如何看懂机场套餐](/tutorials/understand-pricing-plans/)。

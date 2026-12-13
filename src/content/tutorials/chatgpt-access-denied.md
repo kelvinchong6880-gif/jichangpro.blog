@@ -12,6 +12,8 @@ author: "机场 Pro 编辑部"
 
 **先说结论：** 打不开 AI 服务，最常见的原因依次是：**节点地区不在支持列表 → 节点 IP 被识别为机房/代理 IP → 分流规则漏了 AI 域名 → DNS 泄漏或浏览器缓存了旧地区信息**。按下面顺序排查，大多能解决。
 
+> 如果是机场本身 IP 质量不行，可以参考 [ChatGPT 机场推荐：哪些机场更适合访问 AI 工具](/tutorials/chatgpt-jichang-tuijian/)。
+
 ## 第 1 步：换到支持地区的节点
 
 ChatGPT、Claude 等服务**不支持中国大陆和香港**等地区，详见官方列表：[ChatGPT 支持的国家和地区](https://help.openai.com/en/articles/7947663-chatgpt-supported-countries)、[Claude 支持的国家和地区](https://www.anthropic.com/supported-countries)。如果你用的是香港节点，大概率会被拒绝。

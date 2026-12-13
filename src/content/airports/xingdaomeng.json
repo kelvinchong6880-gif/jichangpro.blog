@@ -5,13 +5,13 @@
   "intro": "官网宣称全 IPLC 专线、低延迟，并支持一次性购买不限时流量。",
   "fit": "用量不固定、喜欢囤流量的用户",
   "summary": "不限时流量包选择多（100GB / 300GB / 1TB），1TB 600 元。月付 25 元起 150GB。官网宣称全 IPLC 专线、低延迟。",
-  "website": "https://kfccbb.xingdaomeng.com/#/?code=0YcwWgSw",
-  "promoLink": "https://kfccbb.xingdaomeng.com/#/?code=0YcwWgSw",
+  "website": "https://vip06.xdmaffvip.com/#/?code=0YcwWgSw",
+  "promoLink": "https://vip06.xdmaffvip.com/#/?code=0YcwWgSw",
   "promoCode": "nmw888",
   "promoCodeNote": "优惠幅度及适用套餐以结算页为准",
   "plans": [
     {
-      "name": "星岛梦 · 贴心小包",
+      "name": "星岛梦 · 高校套餐",
       "currency": "CNY",
       "cycle": "年付",
       "price": null,
@@ -91,8 +91,8 @@
   "tags": [
     "专线"
   ],
-  "dataSource": "用户资料导入",
-  "priceCheckDate": "2026-10-23",
+  "dataSource": "用户资料导入（2027 最新套餐价格表）",
+  "priceCheckDate": "2026-12-13",
   "testStatus": "untested",
   "testDateRange": null,
   "testMethod": null,

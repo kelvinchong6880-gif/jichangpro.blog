@@ -34,7 +34,7 @@
 | [机场评测大全2026：9家翻墙机场套餐、线路与优缺点](https://jichangpro.blog/reviews/) | 收录 Sogo 云、飞猫云、光速云、星岛梦等 9 家机场的评测：套餐价格、每 GB 成本、线路宣称、优缺点与选购建议，持 |
 | [二猫云评测2026：套餐价格、线路与优缺点分析](https://jichangpro.blog/reviews/ermao/) | 二猫云怎么样？本文整理二猫云全部套餐价格（月付 ¥20 起，130GB/月）、年付小包与不限时流量包，按用量给出选购建议 |
 | [飞猫云评测2026：套餐价格、线路与优缺点分析](https://jichangpro.blog/reviews/feimao/) | 飞猫云怎么样？本文整理飞猫云全部套餐价格（月付 ¥25 起，150GB/月）、年付小包与不限时流量包，按用量给出选购建议 |
-| [光速云评测2026：套餐价格、线路与优缺点分析](https://jichangpro.blog/reviews/guangsu/) | 光速云怎么样？本文整理光速云全部套餐价格（月付 ¥23 起，138GB/月）、年付小包与不限时流量包，按用量给出选购建议 |
+| [光速云评测2026：套餐价格、线路与优缺点分析](https://jichangpro.blog/reviews/guangsu/) | 光速云怎么样？本文整理光速云全部套餐价格（月付 ¥25 起，168GB/月）、年付小包与不限时流量包，按用量给出选购建议 |
 | [极连云评测2026：套餐价格、线路与优缺点分析](https://jichangpro.blog/reviews/jilian/) | 极连云怎么样？本文整理极连云全部套餐价格（月付 ¥18 起，100GB/月）、年付小包与不限时流量包，按用量给出选购建议 |
 | [全球云评测2026：套餐价格、线路与优缺点分析](https://jichangpro.blog/reviews/quanqiu/) | 全球云怎么样？本文整理全球云全部套餐价格（月付 ¥20 起，120GB/月）、年付小包与不限时流量包，按用量给出选购建议 |
 | [Sogo 云评测2026：套餐价格、线路与优缺点分析](https://jichangpro.blog/reviews/sogo/) | Sogo 云怎么样？本文整理Sogo 云全部套餐价格（月付 ¥25 起，150GB/月）、年付小包与不限时流量包，按用量 |
@@ -45,6 +45,8 @@
 | 页面 | 简介 |
 | --- | --- |
 | [机场使用教程：Clash、v2rayN、小火箭配置与常见问题](https://jichangpro.blog/tutorials/) | 机场新手教程合集：Clash Verge Rev、v2rayN、Shadowrocket 小火箭配置，机场套餐怎么选，节 |
+| [ChatGPT 机场推荐 2026：哪些机场更适合访问 ChatGPT、Claude、Gemini 等 AI 工具？](https://jichangpro.blog/tutorials/chatgpt-jichang-tuijian/) | 按节点地区、原生 IP、专线线路对比 9 家机场的 AI 解锁宣称与第三方测试，并按用量给出套餐建议。 |
+| [Shadowrocket 机场推荐 2026：小火箭用户怎么选机场订阅？](https://jichangpro.blog/tutorials/shadowrocket-jichang-tuijian/) | 对比 9 家支持小火箭订阅的机场，按手机轻度、日常主力、多设备、备用四种情况推荐套餐。 |
 | [用机场打不开 ChatGPT / Claude？“不支持所在地区”的原因与解决办法](https://jichangpro.blog/tutorials/chatgpt-access-denied/) | 开了代理仍提示 ChatGPT 不可用、Claude 不支持所在地区、Access denied？多数是节点地区、IP  |
 | [Clash Verge Rev 使用教程：Windows / macOS 安装、导入订阅与 TUN 模式](https://jichangpro.blog/tutorials/clash-verge-rev-guide/) | Clash Verge Rev 是目前 Windows 和 macOS 上最常用的 Clash 图形客户端（Mihomo |
 | [机场设备数限制是什么？不限设备、多人合租要注意什么](https://jichangpro.blog/tutorials/device-limit-explain/) | 机场的“设备数限制”指同一账号能同时在线的设备数量。本文解释设备数和在线 IP 的计算方式、超限后会怎样、“不限设备”是 |

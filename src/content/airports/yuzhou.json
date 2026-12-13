@@ -8,7 +8,7 @@
   "website": "https://wzjc.yuzoucloud.cc/#/?code=IWowgER5",
   "promoLink": "https://wzjc.yuzoucloud.cc/#/?code=IWowgER5",
   "promoCode": "YUZHOU553",
-  "promoCodeNote": "优惠幅度及适用套餐以结算页为准",
+  "promoCodeNote": "新用户 8 折，适用套餐以结算页为准",
   "plans": [
     {
       "name": "星云年付小包",
@@ -17,6 +17,15 @@
       "price": null,
       "yearlyPrice": 96,
       "traffic": 60,
+      "type": "monthly_refresh"
+    },
+    {
+      "name": "星云年付尊享版",
+      "currency": "CNY",
+      "cycle": "年付",
+      "price": null,
+      "yearlyPrice": 188,
+      "traffic": 100,
       "type": "monthly_refresh"
     },
     {
@@ -56,7 +65,7 @@
       "type": "monthly_refresh"
     },
     {
-      "name": "行星基础版",
+      "name": "行星基础版（不限时）",
       "currency": "CNY",
       "cycle": "一次性",
       "price": 110,
@@ -66,12 +75,12 @@
       "note": "不限时"
     },
     {
-      "name": "恒星标准版 (不限时）",
+      "name": "恒星标准版（不限时）",
       "currency": "CNY",
       "cycle": "一次性",
       "price": 220,
       "yearlyPrice": null,
-      "traffic": 200,
+      "traffic": 240,
       "type": "one_time"
     }
   ],
@@ -84,8 +93,8 @@
   "tags": [
     "专线"
   ],
-  "dataSource": "用户资料导入",
-  "priceCheckDate": "2026-10-23",
+  "dataSource": "用户资料导入（2027 最新套餐价格表）",
+  "priceCheckDate": "2026-12-13",
   "testStatus": "untested",
   "testDateRange": null,
   "testMethod": null,

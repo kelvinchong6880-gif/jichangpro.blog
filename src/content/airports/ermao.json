@@ -4,27 +4,18 @@
   "slug": "ermao",
   "intro": "官网宣称提供 IEPL 专线节点，不限速、不限设备，可解锁流媒体。",
   "fit": "入门用户、预算 20 元左右",
-  "summary": "白猫套餐 20 元/月 130GB，入门门槛低；99 元不限时 100GB 适合低频使用。官网宣称 IEPL 专线、不限速不限设备。",
-  "website": "https://wzjc.2maoyunaff.cc/#/?code=bvsFDmSt",
-  "promoLink": "https://wzjc.2maoyunaff.cc/#/?code=bvsFDmSt",
+  "summary": "白猫套餐 20 元/月 130GB，入门门槛低；不限时套餐 100 元 100GB、199 元 200GB，适合低频使用。官网宣称 IEPL 专线、不限速不限设备，并有自研客户端。",
+  "website": "https://agvqp353.erercatbiu.ink/#/?code=bvsFDmSt",
+  "promoLink": "https://agvqp353.erercatbiu.ink/#/?code=bvsFDmSt",
   "promoCode": "ermao888",
   "promoCodeNote": "优惠幅度及适用套餐以结算页为准",
   "plans": [
-    {
-      "name": "二猫云 · 不限时套餐",
-      "currency": "CNY",
-      "cycle": "一次性",
-      "price": 99,
-      "yearlyPrice": null,
-      "traffic": 100,
-      "type": "one_time"
-    },
     {
       "name": "二猫年付小包",
       "currency": "CNY",
       "cycle": "年付",
       "price": null,
-      "yearlyPrice": 89,
+      "yearlyPrice": 96,
       "traffic": 60,
       "type": "monthly_refresh"
     },
@@ -63,6 +54,24 @@
       "yearlyPrice": null,
       "traffic": 850,
       "type": "monthly_refresh"
+    },
+    {
+      "name": "二猫云 · 不限时套餐",
+      "currency": "CNY",
+      "cycle": "一次性",
+      "price": 100,
+      "yearlyPrice": null,
+      "traffic": 100,
+      "type": "one_time"
+    },
+    {
+      "name": "二猫云 · 不限时套餐加大版",
+      "currency": "CNY",
+      "cycle": "一次性",
+      "price": 199,
+      "yearlyPrice": null,
+      "traffic": 200,
+      "type": "one_time"
     }
   ],
   "deviceLimit": null,
@@ -73,8 +82,8 @@
   "tags": [
     "专线"
   ],
-  "dataSource": "用户资料导入",
-  "priceCheckDate": "2026-10-23",
+  "dataSource": "用户资料导入（2027 最新套餐价格表）",
+  "priceCheckDate": "2026-12-13",
   "testStatus": "untested",
   "testDateRange": null,
   "testMethod": null,

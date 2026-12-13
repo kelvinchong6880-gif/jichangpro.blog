@@ -2,67 +2,66 @@
   "id": "guangsu",
   "name": "光速云",
   "slug": "guangsu",
-  "intro": "官网宣称提供全球 IPLC 节点，原生 IP 解锁流媒体，支持多种付费周期。",
+  "intro": "官网宣称 IEPL / IPLC 专线，单节点峰值 2.5Gbps，原生 IP 解锁流媒体与 AI 工具，不限设备数。",
   "fit": "预算 25–35 元、想多要流量的用户",
-  "summary": "极速版 23 元/月 138GB，流光版 34 元/月 238GB，中档价位流量给得较足。官网宣称全球节点 IPLC、原生 IP 解锁流媒体。",
+  "summary": "极速A版 25 元/月 168GB、流光C版 34 元/月 268GB，同价位流量给得最足；另有 147 元 247GB 的不限时套餐。官网宣称 IEPL / IPLC 专线、原生 IP 解锁。",
   "website": "https://mdlky.gsyaff.com/#/?code=5PLKd4WN",
   "promoLink": "https://mdlky.gsyaff.com/#/?code=5PLKd4WN",
   "promoCode": "AMM",
   "promoCodeNote": "优惠幅度及适用套餐以结算页为准",
   "plans": [
     {
-      "name": "轻量版",
+      "name": "光速云 · 轻量B版",
       "currency": "CNY",
       "cycle": "年付",
       "price": null,
       "yearlyPrice": 99,
-      "traffic": 59,
-      "type": "monthly_refresh",
-      "note": "折合¥8.25/月，需一次支付¥99"
-    },
-    {
-      "name": "光速云 · 极速版",
-      "currency": "CNY",
-      "cycle": "月付",
-      "price": 23,
-      "yearlyPrice": null,
-      "traffic": 138,
+      "traffic": 69,
       "type": "monthly_refresh"
     },
     {
-      "name": "光速云 · 流光版",
+      "name": "光速云 · 极速A版",
+      "currency": "CNY",
+      "cycle": "月付",
+      "price": 25,
+      "yearlyPrice": null,
+      "traffic": 168,
+      "type": "monthly_refresh"
+    },
+    {
+      "name": "光速云 · 流光C版",
       "currency": "CNY",
       "cycle": "月付",
       "price": 34,
       "yearlyPrice": null,
-      "traffic": 238,
+      "traffic": 268,
       "type": "monthly_refresh"
     },
     {
-      "name": "光速云 · 量子版",
+      "name": "光速云 · 量子B版",
       "currency": "CNY",
       "cycle": "月付",
       "price": 68,
       "yearlyPrice": null,
-      "traffic": 450,
+      "traffic": 568,
       "type": "monthly_refresh"
     },
     {
-      "name": "光速云 · 无界版",
+      "name": "光速云 · 无界A版",
       "currency": "CNY",
       "cycle": "月付",
-      "price": 130,
+      "price": 138,
       "yearlyPrice": null,
-      "traffic": 900,
+      "traffic": 938,
       "type": "monthly_refresh"
     },
     {
-      "name": "光速云 · 不限时套餐",
+      "name": "致敬斯诺克147永久C套餐",
       "currency": "CNY",
       "cycle": "一次性",
-      "price": 680,
+      "price": 147,
       "yearlyPrice": null,
-      "traffic": 1000,
+      "traffic": 247,
       "type": "one_time"
     },
     {
@@ -84,8 +83,8 @@
   "tags": [
     "专线"
   ],
-  "dataSource": "用户资料导入",
-  "priceCheckDate": "2026-10-23",
+  "dataSource": "用户资料导入（2027 最新套餐价格表）",
+  "priceCheckDate": "2026-12-13",
   "testStatus": "untested",
   "testDateRange": null,
   "testMethod": null,

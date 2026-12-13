@@ -7,8 +7,8 @@
   "summary": "基础套餐 18 元/月 100GB，是本站收录品牌中月付起价最低的一家；价格层级丰富。官网宣称全 IPLC 专线、最高 2.5Gbps。",
   "website": "https://kdjhao.jlyvipaff.com/#/?code=XCwUhWJy",
   "promoLink": "https://kdjhao.jlyvipaff.com/#/?code=XCwUhWJy",
-  "promoCode": "ji8888",
-  "promoCodeNote": "优惠幅度及适用套餐以结算页为准",
+  "promoCode": "JLY888",
+  "promoCodeNote": "全场 8 折，适用套餐以结算页为准",
   "plans": [
     {
       "name": "限时年付套餐体验",
@@ -74,8 +74,8 @@
   "tags": [
     "专线"
   ],
-  "dataSource": "用户资料导入",
-  "priceCheckDate": "2026-10-23",
+  "dataSource": "用户资料导入（2027 最新套餐价格表）",
+  "priceCheckDate": "2026-12-13",
   "testStatus": "untested",
   "testDateRange": null,
   "testMethod": null,

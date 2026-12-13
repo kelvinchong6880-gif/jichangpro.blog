@@ -4,11 +4,11 @@
   "slug": "yifan",
   "intro": "官网宣称提供 IEPL 及企业级专线流量，有自研客户端，并提供不限时流量包。",
   "fit": "确定长期使用、想要年付折扣的用户",
-  "summary": "轻享版 20 元/月 150GB，官网明确标注年付价（168 元/年起），另有不限时流量包和自研客户端。官网宣称 IEPL 专线。",
+  "summary": "轻享版 20 元/月 150GB，官网明确标注季付 55 元、年付 168 元，限时季付特惠低至 48 元；另有不限时流量包和自研客户端。官网宣称 IEPL 专线。",
   "website": "https://wzjc.1flyunaff.cc/#/?code=0tH3Mmch",
   "promoLink": "https://wzjc.1flyunaff.cc/#/?code=0tH3Mmch",
   "promoCode": "1FLYYUN",
-  "promoCodeNote": "优惠幅度及适用套餐以结算页为准",
+  "promoCodeNote": "新用户 9 折，适用套餐以结算页为准",
   "plans": [
     {
       "name": "轻享版",
@@ -92,8 +92,8 @@
   "tags": [
     "专线"
   ],
-  "dataSource": "用户资料导入",
-  "priceCheckDate": "2026-10-23",
+  "dataSource": "用户资料导入（2027 最新套餐价格表）",
+  "priceCheckDate": "2026-12-13",
   "testStatus": "untested",
   "testDateRange": null,
   "testMethod": null,

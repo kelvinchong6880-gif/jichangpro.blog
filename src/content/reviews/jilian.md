@@ -1,9 +1,9 @@
 ---
 title: "极连云评测2026：套餐价格、线路与优缺点分析"
-description: "极连云怎么样？本文整理极连云全部套餐价格（月付 ¥18 起，100GB/月）、年付小包与不限时流量包，按用量给出选购建议，并与同价位机场对比，附优惠码 ji8888。"
+description: "极连云怎么样？本文整理极连云全部套餐价格（月付 ¥18 起，100GB/月）、年付小包与不限时流量包，按用量给出选购建议，并与同价位机场对比，附优惠码 JLY888。"
 serviceId: "jilian"
 publishedAt: 2026-10-02
-updatedAt: 2026-10-23
+updatedAt: 2026-12-13
 draft: false
 author: "机场 Pro 编辑部"
 thirdParty:
@@ -29,8 +29,8 @@ testNote: "本文价格与线路信息整理自官网公开资料；文中“第
 | 不限时流量包 | 1 档，¥399 起（600GB） |
 | 支持客户端 | Clash、Shadowrocket、v2rayN |
 | 设备数限制 | 官网未明确标注 |
-| 优惠码 | `ji8888`（优惠幅度及适用套餐以结算页为准） |
-| 价格核验 | 2026-10-02 |
+| 优惠码 | `JLY888`（全场 8 折，适用套餐以结算页为准） |
+| 价格核验 | 2026-12-13 |
 
 ## 套餐价格明细
 
@@ -63,7 +63,7 @@ testNote: "本文价格与线路信息整理自官网公开资料；文中“第
 | [一翻云](/reviews/yifan/) | ¥20 | 150GB | ¥0.133 |
 | [二猫云](/reviews/ermao/) | ¥20 | 130GB | ¥0.154 |
 | [全球云](/reviews/quanqiu/) | ¥20 | 120GB | ¥0.167 |
-| [光速云](/reviews/guangsu/) | ¥23 | 138GB | ¥0.167 |
+| [光速云](/reviews/guangsu/) | ¥25 | 168GB | ¥0.149 |
 | [宇宙云](/reviews/yuzhou/) | ¥25 | 160GB | ¥0.156 |
 | [Sogo 云](/reviews/sogo/) | ¥25 | 150GB | ¥0.167 |
 | [飞猫云](/reviews/feimao/) | ¥25 | 150GB | ¥0.167 |
@@ -74,7 +74,7 @@ testNote: "本文价格与线路信息整理自官网公开资料；文中“第
 ## 优点
 
 - 价格层级丰富
-- 提供优惠码 `ji8888`
+- 提供优惠码 `JLY888`
 
 ## 需要注意
 
@@ -89,6 +89,6 @@ testNote: "本文价格与线路信息整理自官网公开资料；文中“第
 
 **官网注册（含推广参数）：** <a href="https://kdjhao.jlyvipaff.com/#/?code=XCwUhWJy" target="_blank" rel="sponsored noopener noreferrer" class="btn btn-primary">前往极连云官网</a>
 
-**优惠码：** <code class="promo-code copy-code" data-code="ji8888" title="点击复制">ji8888 <span class="copy-icon">📋</span></code>（点击复制）（优惠幅度及适用套餐以结算页为准）
+**优惠码：** <code class="promo-code copy-code" data-code="JLY888" title="点击复制">JLY888 <span class="copy-icon">📋</span></code>（点击复制）（全场 8 折，适用套餐以结算页为准）
 
 新手使用流程：注册 → 购买套餐 → 复制订阅链接 → 导入客户端。不熟悉的话可以先看 [机场是什么](/tutorials/what-is-jichang/) 和 [如何看懂机场套餐](/tutorials/understand-pricing-plans/)。

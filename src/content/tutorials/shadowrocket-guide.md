@@ -12,6 +12,8 @@ author: "机场 Pro 编辑部"
 
 **一句话说明：** Shadowrocket（俗称“小火箭”）是 iOS 上的付费代理客户端，支持 Shadowsocks、VMess、VLESS、Trojan、Hysteria2 等协议，可以直接导入机场订阅。本站收录的机场都支持它。
 
+> 还没选好机场？看 [Shadowrocket 机场推荐：9 家支持小火箭订阅的机场对比](/tutorials/shadowrocket-jichang-tuijian/)。
+
 ## 第一步：获取 Shadowrocket
 
 Shadowrocket 在中国大陆区 App Store 已下架，需要使用**其他地区的 Apple ID**（如美国、香港、日本区）在 App Store 购买，价格为一次性付费（以当地商店显示为准）。

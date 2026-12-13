@@ -157,7 +157,7 @@ const schema = graph(
             />
             <h2>{sogo.name}</h2>
           </div>
-          <p class="sogo-intro-text">官网宣称：全线 IPLC/IEPL 专线、不限设备数、原生 IP 解锁主流流媒体与 AI 工具。月付、年付小包、不限时流量包三种套餐都有。</p>
+          <p class="sogo-intro-text">官网宣称：IPLC / IEPL 专线、VLESS 协议、不限设备数、原生 IP 解锁主流流媒体与 AI 工具。月付、年付小包、不限时流量包三种套餐都有。</p>
         </div>
 
         <div class="sogo-price-col">
@@ -191,7 +191,7 @@ const schema = graph(
         </thead>
         <tbody>
           {sogo && sogoStats && (
-            <tr><td>不想纠结，要一家全都有</td><td><a href="/reviews/sogo/">{sogo.name}</a></td><td>月付 ¥{sogoStats.minMonthly} 起，全线 IPLC/IEPL 专线，原生支持 Netflix/Disney+ 与 ChatGPT/Claude 解锁，套餐类型最齐全</td></tr>
+            <tr><td>不想纠结，要一家全都有</td><td><a href="/reviews/sogo/">{sogo.name}</a></td><td>月付 ¥{sogoStats.minMonthly} 起，IPLC / IEPL 专线，原生支持 Netflix/Disney+ 与 ChatGPT/Claude 解锁，套餐类型最齐全</td></tr>
           )}
           {cheapest && (
             <tr><td>预算最低，按月付</td><td><a href={`/reviews/${cheapest.a.reviewSlug}/`}>{cheapest.a.name}</a></td><td>月付 ¥{cheapest.stats.minMonthly} 起（{cheapest.stats.entryTraffic}GB/月），收录品牌中月付最低，支持日常基础网页与 YouTube 浏览</td></tr>
@@ -297,7 +297,7 @@ const schema = graph(
         </thead>
         <tbody>
           <tr><td><strong>学生查资料、Google 学术</strong></td><td>30–80GB</td><td>年付小包或入门月付</td><td>¥7–20/月</td><td><a href="/cheap/">便宜机场推荐</a></td></tr>
-          <tr><td><strong>ChatGPT / Claude 日常办公</strong></td><td>30–100GB</td><td>入门月付，选 IP 纯净的节点</td><td>¥20–25/月</td><td><a href="/tutorials/chatgpt-access-denied/">AI 访问报错解决</a></td></tr>
+          <tr><td><strong>ChatGPT / Claude 日常办公</strong></td><td>30–100GB</td><td>入门月付，选 IP 纯净的节点</td><td>¥20–25/月</td><td><a href="/tutorials/chatgpt-jichang-tuijian/">ChatGPT 机场推荐</a> · <a href="/tutorials/chatgpt-access-denied/">AI 访问报错解决</a></td></tr>
           <tr><td><strong>每天看 YouTube、追剧</strong></td><td>200–400GB</td><td>中档月付</td><td>¥30–50/月</td><td><a href="/value/">性价比机场推荐</a></td></tr>
           <tr><td><strong>远程办公、外贸、视频会议</strong></td><td>100–300GB</td><td>专线月付</td><td>¥25–50/月</td><td><a href="/stable/">稳定机场推荐</a></td></tr>
           <tr><td><strong>家庭或多人合用</strong></td><td>500GB 以上</td><td>大流量月付，确认设备数</td><td>¥60–150/月</td><td><a href="/tutorials/device-limit-explain/">设备数限制说明</a></td></tr>
@@ -348,7 +348,7 @@ const schema = graph(
         <tbody>
           <tr><td><strong>Windows</strong></td><td>Clash Verge Rev</td><td>v2rayN</td><td><a href="/tutorials/clash-verge-rev-guide/">Clash Verge Rev 教程</a> · <a href="/tutorials/v2rayn-guide/">v2rayN 教程</a></td></tr>
           <tr><td><strong>macOS</strong></td><td>Clash Verge Rev</td><td>Surge（付费）</td><td><a href="/tutorials/clash-verge-rev-guide/">Clash Verge Rev 教程</a></td></tr>
-          <tr><td><strong>iPhone / iPad</strong></td><td>Shadowrocket（小火箭）</td><td>Quantumult X、Surge</td><td><a href="/tutorials/shadowrocket-guide/">Shadowrocket 教程</a></td></tr>
+          <tr><td><strong>iPhone / iPad</strong></td><td>Shadowrocket（小火箭）</td><td>Quantumult X、Surge</td><td><a href="/tutorials/shadowrocket-guide/">Shadowrocket 教程</a> · <a href="/tutorials/shadowrocket-jichang-tuijian/">小火箭机场推荐</a></td></tr>
           <tr><td><strong>Android</strong></td><td>Clash Meta for Android</td><td>v2rayNG、NekoBox</td><td>导入方式与 Clash Verge Rev 类似</td></tr>
           <tr><td><strong>连不上时</strong></td><td colspan="2">先检查订阅、系统时间和代理模式</td><td><a href="/tutorials/node-timeout-fix/">节点超时排查</a> · <a href="/tutorials/global-vs-rule-mode/">规则与全局模式</a></td></tr>
         </tbody>
@@ -502,7 +502,7 @@ const schema = graph(
   <section class="content-section closing">
     <div style="padding: 1.25rem; background: var(--color-bg-alt); border-radius: var(--radius-md);">
       <p style="margin-bottom: 0.5rem;"><strong>各品牌独立评测：</strong><a href="/reviews/sogo/">Sogo 云评测</a> · <a href="/reviews/feimao/">飞猫云评测</a> · <a href="/reviews/guangsu/">光速云评测</a> · <a href="/reviews/ermao/">二猫云评测</a> · <a href="/reviews/jilian/">极连云评测</a> · <a href="/reviews/">查看全部 9 家品牌评测 &rarr;</a></p>
-      <p style="margin-bottom: 0;"><strong>新手出海选购与配置教程：</strong><a href="/tutorials/how-to-choose/">新手如何选机场</a> · <a href="/tutorials/clash-verge-rev-guide/">Clash Verge 教程</a> · <a href="/tutorials/v2rayn-guide/">v2rayN 教程</a> · <a href="/tutorials/node-timeout-fix/">节点超时解决</a> · <a href="/compare/">机场综合对比表</a> · <a href="/coupons/">机场优惠码</a></p>
+      <p style="margin-bottom: 0;"><strong>新手出海选购与配置教程：</strong><a href="/tutorials/how-to-choose/">新手如何选机场</a> · <a href="/tutorials/chatgpt-jichang-tuijian/">ChatGPT 机场推荐</a> · <a href="/tutorials/shadowrocket-jichang-tuijian/">小火箭机场推荐</a> · <a href="/tutorials/clash-verge-rev-guide/">Clash Verge 教程</a> · <a href="/tutorials/v2rayn-guide/">v2rayN 教程</a> · <a href="/tutorials/node-timeout-fix/">节点超时解决</a> · <a href="/compare/">机场综合对比表</a> · <a href="/coupons/">机场优惠码</a></p>
     </div>
   </section>
 

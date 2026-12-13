@@ -23,6 +23,8 @@
 | 晚高峰卡顿、速度慢、延迟 | `node-timeout-fix` | 稳定 | 区分本地宽带与机场路由问题。 |
 | IPLC、IEPL、中转与直连区别 | `iplc-iepl-difference` / `direct-vs-relay` | 稳定 | 技术名词科普。 |
 | Clash / 小火箭 订阅问题 | `clash-verge-rev-guide` / `shadowrocket-guide` | 首页 | 提供订阅排障方法。 |
+| ChatGPT 机场推荐、AI 机场 | `chatgpt-jichang-tuijian`（2026-12-13 新增） | 首页 / 稳定 | 按 AI 支持地区、原生 IP、专线对比 9 家；与 `chatgpt-access-denied`（排障）分工。 |
+| Shadowrocket 机场推荐、小火箭机场推荐 | `shadowrocket-jichang-tuijian`（2026-12-13 新增） | 首页 / 便宜 | 按手机用量推荐套餐；导入步骤只做摘要，链接到 `shadowrocket-guide`。 |
 | *其他具体客户端的高级用法* | *Surge/Quantumult X 等草稿* | - | 因缺乏最新版本的核对条件，**暂保留为 draft 草稿**，不生成空壳页面。 |
 
 （全站已生成共计 50 篇内容结构，其中包含核实通过的正式文章与未满足审核条件的隔离草稿。）

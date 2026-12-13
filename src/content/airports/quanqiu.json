@@ -7,8 +7,8 @@
   "summary": "入门方案 20 元/月 120GB，商业方案 180 元/月 1500GB；不限时包最大 800GB。主打 BGP 智能优化多线路调度（非专线宣称）。",
   "website": "https://sswdh.gcvipaff.com/#/?code=SHjBKSgm",
   "promoLink": "https://sswdh.gcvipaff.com/#/?code=SHjBKSgm",
-  "promoCode": "zq85",
-  "promoCodeNote": "优惠幅度及适用套餐以结算页为准",
+  "promoCode": "qq88",
+  "promoCodeNote": "新人 9 折，适用套餐以结算页为准",
   "plans": [
     {
       "name": "BGP 智能优化 · 不限时轻量包",
@@ -92,8 +92,8 @@
   "tags": [
     "BGP优化"
   ],
-  "dataSource": "用户资料导入",
-  "priceCheckDate": "2026-10-23",
+  "dataSource": "用户资料导入（2027 最新套餐价格表）",
+  "priceCheckDate": "2026-12-13",
   "testStatus": "untested",
   "testDateRange": null,
   "testMethod": null,
